@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.xlsx
+*.zip
+*.json
+!results/synthetic.json
+!results/retail.json
+retail/

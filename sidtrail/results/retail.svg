@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="415" viewBox="0 0 920 415" role="img" aria-label="SidTrail   /   Tail Recall@20">
+<rect width="100%" height="100%" rx="12" fill="#f7f9fc"/>
+<g font-family="system-ui,sans-serif" fill="#172b43">
+<text x="28" y="42" font-size="25" font-weight="700">SidTrail   /   Tail Recall@20</text>
+<text x="28" y="72" fill="#415771" font-size="15">UCI Online Retail  /  higher is better  /  dot = run   ·   bar = mean</text>
+<path d="M270 115 V383" stroke="#dce3eb"/>
+<text x="270" y="104" fill="#526580" font-size="13" text-anchor="middle">0.00%</text>
+<path d="M400 115 V383" stroke="#dce3eb"/>
+<text x="400" y="104" fill="#526580" font-size="13" text-anchor="middle">3.75%</text>
+<path d="M530 115 V383" stroke="#dce3eb"/>
+<text x="530" y="104" fill="#526580" font-size="13" text-anchor="middle">7.50%</text>
+<path d="M660 115 V383" stroke="#dce3eb"/>
+<text x="660" y="104" fill="#526580" font-size="13" text-anchor="middle">11.25%</text>
+<path d="M790 115 V383" stroke="#dce3eb"/>
+<text x="790" y="104" fill="#526580" font-size="13" text-anchor="middle">15.00%</text>
+<text x="28" y="145" font-size="16">popular</text>
+<rect x="270" y="132" width="0.000" height="16" rx="3" fill="#45658e" opacity=".33"/>
+<circle cx="270.000" cy="140" r="4" fill="#45658e" stroke="white"><title>seed 13 · 0.000%</title></circle>
+<circle cx="270.000" cy="140" r="4" fill="#45658e" stroke="white"><title>seed 29 · 0.000%</title></circle>
+<circle cx="270.000" cy="140" r="4" fill="#45658e" stroke="white"><title>seed 42 · 0.000%</title></circle>
+<circle cx="270.000" cy="140" r="4" fill="#45658e" stroke="white"><title>seed 71 · 0.000%</title></circle>
+<circle cx="270.000" cy="140" r="4" fill="#45658e" stroke="white"><title>seed 101 · 0.000%</title></circle>
+<text x="890" y="145" text-anchor="end" font-weight="600" font-size="17">0.00%</text>
+<text x="28" y="193" font-size="16">markov</text>
+<rect x="270" y="180" width="380.808" height="16" rx="3" fill="#45658e" opacity=".33"/>
+<circle cx="650.808" cy="188" r="4" fill="#45658e" stroke="white"><title>seed 13 · 10.985%</title></circle>
+<circle cx="650.808" cy="188" r="4" fill="#45658e" stroke="white"><title>seed 29 · 10.985%</title></circle>
+<circle cx="650.808" cy="188" r="4" fill="#45658e" stroke="white"><title>seed 42 · 10.985%</title></circle>
+<circle cx="650.808" cy="188" r="4" fill="#45658e" stroke="white"><title>seed 71 · 10.985%</title></circle>
+<circle cx="650.808" cy="188" r="4" fill="#45658e" stroke="white"><title>seed 101 · 10.985%</title></circle>
+<text x="890" y="193" text-anchor="end" font-weight="600" font-size="17">10.98%</text>
+<text x="28" y="241" font-size="16">attention</text>
+<rect x="270" y="228" width="439.899" height="16" rx="3" fill="#45658e" opacity=".33"/>
+<circle cx="709.899" cy="236" r="4" fill="#45658e" stroke="white"><title>seed 13 · 12.689%</title></circle>
+<circle cx="696.768" cy="236" r="4" fill="#45658e" stroke="white"><title>seed 29 · 12.311%</title></circle>
+<circle cx="716.465" cy="236" r="4" fill="#45658e" stroke="white"><title>seed 42 · 12.879%</title></circle>
+<circle cx="713.838" cy="236" r="4" fill="#45658e" stroke="white"><title>seed 71 · 12.803%</title></circle>
+<circle cx="712.525" cy="236" r="4" fill="#45658e" stroke="white"><title>seed 101 · 12.765%</title></circle>
+<text x="890" y="241" text-anchor="end" font-weight="600" font-size="17">12.69%</text>
+<text x="28" y="289" font-size="16">permuted</text>
+<rect x="270" y="276" width="388.162" height="16" rx="3" fill="#45658e" opacity=".33"/>
+<circle cx="641.616" cy="284" r="4" fill="#45658e" stroke="white"><title>seed 13 · 10.720%</title></circle>
+<circle cx="649.495" cy="284" r="4" fill="#45658e" stroke="white"><title>seed 29 · 10.947%</title></circle>
+<circle cx="627.172" cy="284" r="4" fill="#45658e" stroke="white"><title>seed 42 · 10.303%</title></circle>
+<circle cx="694.141" cy="284" r="4" fill="#45658e" stroke="white"><title>seed 71 · 12.235%</title></circle>
+<circle cx="678.384" cy="284" r="4" fill="#45658e" stroke="white"><title>seed 101 · 11.780%</title></circle>
+<text x="890" y="289" text-anchor="end" font-weight="600" font-size="17">11.20%</text>
+<text x="28" y="337" font-size="16">semantic</text>
+<rect x="270" y="324" width="426.242" height="16" rx="3" fill="#007664" opacity=".33"/>
+<circle cx="688.889" cy="332" r="4" fill="#007664" stroke="white"><title>seed 13 · 12.083%</title></circle>
+<circle cx="678.384" cy="332" r="4" fill="#007664" stroke="white"><title>seed 29 · 11.780%</title></circle>
+<circle cx="684.949" cy="332" r="4" fill="#007664" stroke="white"><title>seed 42 · 11.970%</title></circle>
+<circle cx="700.707" cy="332" r="4" fill="#007664" stroke="white"><title>seed 71 · 12.424%</title></circle>
+<circle cx="728.283" cy="332" r="4" fill="#007664" stroke="white"><title>seed 101 · 13.220%</title></circle>
+<text x="890" y="337" text-anchor="end" font-weight="600" font-size="17">12.30%</text>
+</g></svg>
